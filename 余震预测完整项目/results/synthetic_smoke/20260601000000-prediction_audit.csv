@@ -1,0 +1,3 @@
+﻿window,file,issue_hours,feature_cutoff_hours,model_mag,model_time,proxy
+T1,20260601000000-T1-T2.csv,6.0,0.0,ridge,median,largest observed Mw-family event
+T2,20260601000000-T1-T2.csv,6.0,6.0,median,ridge,largest observed Mw-family event

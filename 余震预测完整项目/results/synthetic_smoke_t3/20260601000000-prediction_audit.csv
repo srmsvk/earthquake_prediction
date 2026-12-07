@@ -1,0 +1,2 @@
+﻿window,file,issue_hours,feature_cutoff_hours,model_mag,model_time,proxy
+T3,20260601000000-T3.csv,60.0,60.0,ridge,ridge,largest observed Mw-family event

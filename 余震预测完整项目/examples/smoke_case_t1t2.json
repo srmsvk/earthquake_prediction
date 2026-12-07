@@ -1,0 +1,12 @@
+{
+  "mainshock_id": "20260601000000",
+  "issue_time": "2026-06-01 06:00:00",
+  "time_basis": "UTC",
+  "lon": 120.00,
+  "lat": 30.00,
+  "depth_km": 12.0,
+  "mainshock_mag": 6.5,
+  "mainshock_mag_type": "Mw",
+  "submission_mag_type": "Mw",
+  "observed_catalog_csv": "examples/smoke_observed.csv"
+}

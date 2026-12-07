@@ -1,0 +1,21 @@
+﻿sequence_id,status,rows_read,rows_parsed,mag_types,sources,mainshock_row_present_in_sequence,pre_mainshock_rows,duplicate_timestamps,issues
+20010126031640,REVIEW,77,77,mb|ms|mwc,USGS,YES,0,0,multiple magnitude types; raw numeric maxima are provisional
+20021103221241,REVIEW,821,821,mb|ml|mw,USGS,YES,40,0,40 pre-mainshock/background rows excluded from window targets; multiple magnitude types; raw numeric maxima are provisional
+20031227160059,REVIEW,222,222,mb|ms|mwb|mwc,USGS,YES,43,0,43 pre-mainshock/background rows excluded from window targets; multiple magnitude types; raw numeric maxima are provisional
+20041226005853,REVIEW,1428,1428,mb|mw|mwb|mwc,USGS,YES,62,0,62 pre-mainshock/background rows excluded from window targets; multiple magnitude types; raw numeric maxima are provisional
+20070815234057,REVIEW,154,154,m|mb|ml|mwc,USGS,YES,6,0,6 pre-mainshock/background rows excluded from window targets; multiple magnitude types; raw numeric maxima are provisional
+20080512062804,OK,493,493,M,CENC,YES,0,0,
+20100227080123,REVIEW,203,203,mb|ms|mw|mwb|mwc,USGS,YES,4,0,4 pre-mainshock/background rows excluded from window targets; multiple magnitude types; raw numeric maxima are provisional
+20110311054624,REVIEW,3388,3388,mb|ms|mwb|mwc|mwr|mww,USGS,YES,216,0,216 pre-mainshock/background rows excluded from window targets; multiple magnitude types; raw numeric maxima are provisional
+20120411083836,REVIEW,512,512,mb|ml|mw|mwb|mwc|mww,USGS,YES,44,0,44 pre-mainshock/background rows excluded from window targets; multiple magnitude types; raw numeric maxima are provisional
+20130420000246,REVIEW,135,135,M,CENC,YES,2,0,2 pre-mainshock/background rows excluded from window targets
+20150425061125,REVIEW,249,249,mb|mw|mwb|mwr|mww,USGS,YES,3,0,3 pre-mainshock/background rows excluded from window targets; multiple magnitude types; raw numeric maxima are provisional
+20190706031953,REVIEW,1136,1136,ml|mlr|mw,USGS,YES,160,6,6 duplicate timestamps; 160 pre-mainshock/background rows excluded from window targets; multiple magnitude types; raw numeric maxima are provisional
+20201030115127,REVIEW,27,27,mb|mww,USGS,YES,0,0,multiple magnitude types; raw numeric maxima are provisional
+20210521134834,REVIEW,47,47,M,CENC,YES,10,0,10 pre-mainshock/background rows excluded from window targets
+20210521180411,OK,60,60,M,CENC,YES,0,0,
+20210814122908,REVIEW,39,39,mb|ml|mwr|mww,USGS,YES,0,0,multiple magnitude types; raw numeric maxima are provisional
+20220905045218,OK,18,18,M,CENC,YES,0,0,
+20230206011734,REVIEW,458,458,mb|ml|mwr|mww,USGS,YES,5,0,5 pre-mainshock/background rows excluded from window targets; multiple magnitude types; raw numeric maxima are provisional
+20231202143704,REVIEW,781,781,mb|mww,USGS,YES,8,0,8 pre-mainshock/background rows excluded from window targets; multiple magnitude types; raw numeric maxima are provisional
+20240122180905,OK,206,206,M,CENC,YES,0,0,

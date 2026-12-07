@@ -1,0 +1,14 @@
+{
+  "T1": {
+    "magnitude": "ridge",
+    "time": "median"
+  },
+  "T2": {
+    "magnitude": "median",
+    "time": "ridge"
+  },
+  "T3": {
+    "magnitude": "ridge",
+    "time": "ridge"
+  }
+}

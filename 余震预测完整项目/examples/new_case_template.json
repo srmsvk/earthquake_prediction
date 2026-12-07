@@ -1,0 +1,12 @@
+{
+  "mainshock_id": "YYYYMMDDhhmmss",
+  "issue_time": "YYYY-MM-DD HH:MM:SS",
+  "time_basis": "Set explicitly to UTC or Asia/Shanghai and use the same basis in all timestamps",
+  "lon": 0.0,
+  "lat": 0.0,
+  "depth_km": 10.0,
+  "mainshock_mag": 6.0,
+  "mainshock_mag_type": "Mw",
+  "submission_mag_type": "Mw",
+  "observed_catalog_csv": "path/to/observed_events.csv"
+}
